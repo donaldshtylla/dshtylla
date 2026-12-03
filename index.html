@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donald Shtylla — Dizajner</title>
+  <meta name="description" content="Portofoli i Donald Shtylla: identitete vizuale, postera, ndërfaqe dhe paketime.">
+  <meta name="theme-color" content="#F3B21B">
+  <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#pune" data-i18n="skip">Kalo te punët</a>
+
+  <div class="paint" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="mark" href="#top" aria-label="Donald Shtylla, kreu i faqes">DS</a>
+    <nav aria-label="Kryesore" data-i18n-aria="navLabel">
+      <ul>
+        <li><a href="#pune" data-i18n="navWork">Punët</a></li>
+        <li><a href="#rreth" data-i18n="navAbout">Rreth meje</a></li>
+        <li><a href="#kontakt" data-i18n="navContact">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="lang" role="group" aria-label="Gjuha" data-i18n-aria="langLabel">
+      <button type="button" data-lang="sq" aria-pressed="true">SQ</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Facade -->
+    <section class="facade" aria-labelledby="name">
+      <div class="facade__paint" aria-hidden="true">
+        <span class="f-red"></span>
+        <span class="f-pink"></span>
+      </div>
+
+      <h1 id="name" class="name">
+        <span class="name__line">Donald</span>
+        <span class="name__line">Shtylla</span>
+      </h1>
+
+      <div class="plaque">
+        <p class="plaque__role" data-i18n="role">Dizajner grafik &amp; ndërfaqesh</p>
+        <p class="plaque__line" data-i18n="tagline">Ngjyrë e guximshme, sistem i qartë, karakter që mbahet mend.</p>
+        <a class="btn" href="#pune">
+          <span data-i18n="cta">Shiko punët</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m0 0-6-6m6 6 6-6"/></svg>
+        </a>
+      </div>
+
+      <div class="floor">
+        <ul class="windows" aria-label="Projektet" data-i18n-aria="windowsLabel">
+          <li><a class="window" href="#p-rrugica" style="--c: var(--ochre)"><span class="window__glass" data-art="rrugica"></span><span class="window__label">Kafe Rrugica</span></a></li>
+          <li><a class="window" href="#p-drita" style="--c: var(--cobalt)"><span class="window__glass" data-art="drita"></span><span class="window__label" data-i18n="p2Title">Festivali i Dritës</span></a></li>
+          <li><a class="window" href="#p-bileta" style="--c: var(--mint)"><span class="window__glass" data-art="bileta"></span><span class="window__label">Bileta</span></a></li>
+          <li><a class="window" href="#p-libri" style="--c: var(--pink)"><span class="window__glass" data-art="libri"></span><span class="window__label" data-i18n="p4Title">Shtëpia e Librit</span></a></li>
+          <li><a class="window" href="#p-uji" style="--c: var(--sky)"><span class="window__glass" data-art="uji"></span><span class="window__label">Ujë Mali</span></a></li>
+          <li><a class="window" href="#p-pazari" style="--c: var(--red)"><span class="window__glass" data-art="pazari"></span><span class="window__label" data-i18n="p6Title">Harta e Pazarit</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="pune" class="work" aria-labelledby="work-title">
+      <div class="work__intro" data-paint="concrete">
+        <h2 id="work-title" data-i18n="workTitle">Gjashtë dritare, gjashtë punë.</h2>
+        <p data-i18n="workNote">Projekte shembull, që tregojnë si do të duket faqja. Zëvendësohen me punë reale.</p>
+      </div>
+
+      <article id="p-rrugica" class="project" data-paint="ochre">
+        <figure class="project__art" data-art="rrugica"></figure>
+        <div class="project__text">
+          <p class="project__meta"><span data-i18n="catBrand">Identitet vizual</span> · 2026</p>
+          <h3>Kafe Rrugica</h3>
+          <p data-i18n="p1Desc">Logo, gotat dhe tabelat për një kafene të vogël në një rrugicë të Tiranës. Një rreth i trashë që ngjan me filxhanin parë nga lart.</p>
+          <ul class="tags"><li data-i18n="tLogo">Logo</li><li data-i18n="tPackaging">Paketim</li><li data-i18n="tSignage">Tabela</li></ul>
+        </div>
+      </article>
+
+      <article id="p-drita" class="project project--flip" data-paint="cobalt">
+        <figure class="project__art" data-art="drita"></figure>
+        <div class="project__text">
+          <p class="project__meta"><span data-i18n="catPoster">Seri posterash</span> · 2025</p>
+          <h3 data-i18n="p2Title">Festivali i Dritës</h3>
+          <p data-i18n="p2Desc">Pesë postera për një festival drite në qytet. Harqet rriten nga një poster te tjetri, si drita që ndizet natë pas nate.</p>
+          <ul class="tags"><li data-i18n="tPoster">Poster</li><li data-i18n="tType">Tipografi</li><li data-i18n="tMotion">Animim</li></ul>
+        </div>
+      </article>
+
+      <article id="p-bileta" class="project" data-paint="mint">
+        <figure class="project__art" data-art="bileta"></figure>
+        <div class="project__text">
+          <p class="project__meta"><span data-i18n="catUI">Ndërfaqe aplikacioni</span> · 2025</p>
+          <h3>Bileta</h3>
+          <p data-i18n="p3Desc">Një aplikacion për biletat e autobusit urban: blej, trego, hip. Tre hapa, me ngjyrën e linjës gjithmonë në plan të parë.</p>
+          <ul class="tags"><li>UI</li><li>UX</li><li data-i18n="tPrototype">Prototip</li></ul>
+        </div>
+      </article>
+
+      <article id="p-libri" class="project project--flip" data-paint="pink">
+        <figure class="project__art" data-art="libri"></figure>
+        <div class="project__text">
+          <p class="project__meta"><span data-i18n="catEditorial">Editorial &amp; web</span> · 2024</p>
+          <h3 data-i18n="p4Title">Shtëpia e Librit</h3>
+          <p data-i18n="p4Desc">Kopertina dhe faqe interneti për një librari të pavarur. Kurrizet e librave bëhen sistemi i ngjyrave të gjithë markës.</p>
+          <ul class="tags"><li data-i18n="tCovers">Kopertina</li><li>Web</li><li data-i18n="tSystem">Sistem ngjyrash</li></ul>
+        </div>
+      </article>
+
+      <article id="p-uji" class="project" data-paint="sky">
+        <figure class="project__art" data-art="uji"></figure>
+        <div class="project__text">
+          <p class="project__meta"><span data-i18n="catPackaging">Paketim</span> · 2024</p>
+          <h3>Ujë Mali</h3>
+          <p data-i18n="p5Desc">Etiketa për një ujë mineral nga malet e jugut. Maja e malit dhe niveli i ujit ndajnë të njëjtën vijë.</p>
+          <ul class="tags"><li data-i18n="tLabel">Etiketë</li><li>Logo</li><li data-i18n="tIllustration">Ilustrim</li></ul>
+        </div>
+      </article>
+
+      <article id="p-pazari" class="project project--flip" data-paint="red">
+        <figure class="project__art" data-art="pazari"></figure>
+        <div class="project__text">
+          <p class="project__meta"><span data-i18n="catWayfinding">Sinjalistikë</span> · 2023</p>
+          <h3 data-i18n="p6Title">Harta e Pazarit</h3>
+          <p data-i18n="p6Desc">Shenja dhe hartë për një treg të mbuluar. Çdo sektor ka ngjyrën dhe piktogramin e vet, që lexohen nga larg.</p>
+          <ul class="tags"><li data-i18n="tPictograms">Piktograme</li><li data-i18n="tMap">Hartë</li><li data-i18n="tSignage">Tabela</li></ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- About -->
+    <section id="rreth" class="about" data-paint="concrete" aria-labelledby="about-title">
+      <h2 id="about-title" class="about__title" data-i18n="aboutTitle">Dizajnoj si lyhen pallatet e Tiranës: me guxim, por me plan.</h2>
+      <div class="about__body">
+        <p data-i18n="aboutP1">Punoj me marka të vogla dhe ekipe që duan të dallohen. Nis gjithmonë nga pyetja se çfarë duhet të mbajë mend njeriu që e sheh, pastaj ndërtoj sistemin që e bën këtë të përsëritshëm.</p>
+        <p data-i18n="aboutP2">Ngjyra është mjeti im i parë. Tipografia dhe rrjeti janë ato që e mbajnë në këmbë.</p>
+      </div>
+      <div class="services">
+        <h3 data-i18n="servicesTitle">Çfarë bëj</h3>
+        <ul>
+          <li data-i18n="s1">Identitet vizual &amp; logo</li>
+          <li data-i18n="s2">Dizajn ndërfaqesh (UI/UX)</li>
+          <li data-i18n="s3">Postera &amp; fushata</li>
+          <li data-i18n="s4">Paketim &amp; etiketa</li>
+          <li data-i18n="s5">Sinjalistikë</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="kontakt" class="contact" data-paint="red" aria-labelledby="contact-title">
+      <h2 id="contact-title" data-i18n="contactTitle">Keni një mur bosh? Le ta lyejmë.</h2>
+      <a class="contact__mail" href="mailto:pershendetje@example.com">pershendetje@example.com</a>
+      <ul class="socials">
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Behance</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Donald Shtylla</p>
+    <a href="#top" data-i18n="backTop">Kthehu lart</a>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
